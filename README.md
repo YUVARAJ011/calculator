@@ -1,5 +1,5 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
+## Date:09-12-2026
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
@@ -19,9 +19,49 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 ## PROGRAM
 
+          <html>
+          <head>
+              <title>Calculator</title>
+              <style>
+                  .calc { width: 200px; margin: 50px auto; text-align: center; }
+                  input { width: 180px; height: 30px; margin-bottom: 10px; text-align: right; }
+                  button { width: 42px; height: 42px; margin: 2px; }
+              </style>
+          </head>
+          <body>
+              <div class="calc">
+                  <input type="text" id="display" readonly><br>
+                  <button onclick="add('7')">7</button>
+                  <button onclick="add('8')">8</button>
+                  <button onclick="add('9')">9</button>
+                  <button onclick="add('/')">/</button><br>
+                  <button onclick="add('4')">4</button>
+                  <button onclick="add('5')">5</button>
+                  <button onclick="add('6')">6</button>
+                  <button onclick="add('*')">*</button><br>
+                  <button onclick="add('1')">1</button>
+                  <button onclick="add('2')">2</button>
+                  <button onclick="add('3')">3</button>
+                  <button onclick="add('-')">-</button><br>
+                  <button onclick="add('0')">0</button>
+                  <button onclick="clr()">C</button>
+                  <button onclick="calc()">=</button>
+                  <button onclick="add('+')">+</button>
+              </div>
+          
+              <script>
+                  let d = document.getElementById('display');
+                  function add(v) { d.value += v; }
+                  function clr() { d.value = ''; }
+                  function calc() { d.value = eval(d.value); }
+              </script>
+          </body>
+          </html>
+
 
 
 ## OUTPUT
+<img width="1912" height="967" alt="Screenshot 2026-12-09 123700" src="https://github.com/user-attachments/assets/f8713d5e-c88f-4331-a1b8-60e327102c66" />
 
 
 ## RESULT
